@@ -1,0 +1,7 @@
+{
+    "name": "home-vact/website",
+    "description": "VAct Technologies PHP site on Railway",
+    "require": {
+        "php": ">=7.4"
+    }
+}
